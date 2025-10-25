@@ -1,0 +1,112 @@
+/* custom property */
+:root {
+    --accent-color: #800000;  /* could also be coded #800 */
+}
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* default styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    width: 80%;
+    margin: auto;
+    border: 2px solid var(--accent-color);
+}
+
+/* links */
+a:hover, a:focus {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+/* headings default sizes */
+h1 {
+    font-size: 150%;
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+h2 {
+    font-size: 130%;
+    color: var(--accent-color);
+}
+
+h3 {
+    font-size: 105%;
+}
+
+/* default padding for text elements */
+h1, h2, h3, p, ul {
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
+
+/* default margin for unordered lists */
+ul {
+    margin-left: 2em;
+}
+
+/* the styles for the header */
+header {
+    border-bottom: 2px solid var(--accent-color);
+    background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100%);
+}
+
+header h2 {
+    font-size: 175%;
+    text-indent: 0;
+    padding-bottom: 0;
+}
+
+header h3 {
+    font-size: 130%;
+    font-style: italic;
+    text-indent: 0;
+    padding-bottom: 1em;
+}
+
+header img {
+    float: left;
+    margin: 0.75em 1em;
+}
+
+/* the styles for the main content */
+main {
+    clear: left;
+    padding: 0 1em 1em 1em;
+}
+
+/* blockquote styling */
+blockquote {
+    font-style: italic;
+    padding-left: 1em;
+}
+
+/* speaker images styling */
+main img {
+    border: 4px double var(--accent-color);
+    border-radius: 8px;
+}
+
+/* the styles for the footer */
+footer {
+    background-color: var(--accent-color);
+}
+
+footer p {
+    text-align: center;
+    color: white;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+/* CSS class */
+.large {
+    font-size: 125%;
+}
